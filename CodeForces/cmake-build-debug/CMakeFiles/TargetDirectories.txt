@@ -1,0 +1,4 @@
+C:/CodeForces/cmake-build-debug/CMakeFiles/CodeForces.dir
+C:/CodeForces/cmake-build-debug/CMakeFiles/test.dir
+C:/CodeForces/cmake-build-debug/CMakeFiles/edit_cache.dir
+C:/CodeForces/cmake-build-debug/CMakeFiles/rebuild_cache.dir
